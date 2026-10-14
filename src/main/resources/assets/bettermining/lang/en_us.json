@@ -1,0 +1,6 @@
+{
+	"enchantment.bettermining.vein_miner": "Vein Miner",
+	"enchantment.bettermining.vein_miner.desc": "While sneaking, mining an ore also mines the same ore connected to it.",
+	"enchantment.bettermining.smelting_touch": "Smelting Touch",
+	"enchantment.bettermining.smelting_touch.desc": "Ores drop their smelted result, as if they had been through a furnace."
+}

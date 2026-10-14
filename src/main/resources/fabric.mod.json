@@ -1,0 +1,30 @@
+{
+	"schemaVersion": 1,
+	"id": "bettermining",
+	"version": "${version}",
+	"name": "BetterMining",
+	"description": "Añade dos encantamientos: Vein Miner (minado de vetas conectadas, agachado) y Smelting Touch (las menas sueltan su resultado fundido).",
+	"authors": [
+		"SkyFramework Team"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "All-Rights-Reserved",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.skyframework.bettermining.BetterMiningMod"
+		]
+	},
+	"mixins": [
+		"bettermining.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
