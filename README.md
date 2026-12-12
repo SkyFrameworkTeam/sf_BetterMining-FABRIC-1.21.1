@@ -12,7 +12,8 @@ Añade dos encantamientos: Vein Miner (minado de vetas conectadas, agachado) y S
 
 1. Install the loader (and Fabric API on Fabric) for your Minecraft version.
 2. Put the mod jar in the `mods` folder of the client and/or server.
-3. TODO(Javi): list the required/optional dependency mods for this mod.
+3. Install the dependencies (read from the mod metadata: `fabric.mod.json` / `neoforge.mods.toml` / `mods.toml`):
+   - Fabric: required: Fabric API (`fabric-api` *)
 
 ## Commands and permissions
 
